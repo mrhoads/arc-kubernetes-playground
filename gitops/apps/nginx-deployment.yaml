@@ -8,7 +8,7 @@ metadata:
     purpose: arc-demo
     managed-by: gitops
 spec:
-  replicas: 3
+  replicas: 5
   selector:
     matchLabels:
       app: nginx-demo
